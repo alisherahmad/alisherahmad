@@ -1,86 +1,32 @@
-<!-- Animated wave header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Ali%20Sher%20Ahmad&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Student%20%7C%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" />
-</p>
+# Ali Sher Ahmad
 
-<!-- Typing animation -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=BS+Artificial+Intelligence+%40+COMSATS+Wah;Building+Neural+Networks+for+healthcare;Flutter+%26+Web+Developer+%7C+Freelancer;Turning+ideas+into+working+products+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
+I'm studying BS Artificial Intelligence at COMSATS University Islamabad, Wah Campus, and expect to graduate in 2027. I build AI tools, websites and apps, mostly in Python and JavaScript.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+I'm open to internships, part-time roles and freelance projects.
 
----
+## Projects
 
-### 👋 About Me
+**[Meeting Memory](https://github.com/alisherahmad/meeting-memory)** (Python, Claude API, SQLite, FastAPI)
+An agent that answers questions across 138 meeting transcripts and tracks which decisions were later replaced. A check in the code rejects any quote that isn't word for word in the transcript. The [evaluation report](https://github.com/alisherahmad/meeting-memory/blob/main/docs/EVALUATION_REPORT.md) covers what it gets wrong and why.
 
-- 🎓 Bachelor's in **Artificial Intelligence** at **COMSATS University Islamabad, Wah Campus**
-- 📱 Freelance **web & app developer**: I build Flutter apps and websites for clients
-- 🌱 Currently exploring: GNNs, computer vision, and agent-based modeling
-- 🤝 Open to: internships, freelance projects, and research collaborations
-- 📫 Reach me: **alisherahmad16@gmail.com**
+**[Name classifier](https://github.com/alisherahmad/name-gender-classifier)** (Python, scikit-learn, JavaScript)
+Predicts gender from the spelling of a Pakistani name, with 98.3% accuracy on 492,000 held-out names. The trained model runs entirely in the browser.
 
----
+**[Carvaan](https://github.com/alisherahmad/crvnflutter)** (Flutter, Dart, Firebase)
+A peer-to-peer car rental app designed for Pakistan, with screens for browsing cars, checkout, trips and becoming a host.
 
-### 🛠️ Tech Stack
+**[Computer vision coursework](https://github.com/alisherahmad/Intro-to-Computer-Vision)** (Python, Jupyter)
+Lab work from my Introduction to Computer Vision course, with notebooks and written reports.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,js,react,html,css,tailwind&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,mysql&theme=dark" />
-</p>
+## In progress
 
----
+- **HemoGNN:** my final-year project with a teammate. We tested whether graphs of kidney blood vessels help find early cancer in CT scans. They didn't improve on simpler measurements, and we're writing up that result.
+- **Uniflow:** finding blocked storm drains from photos, also as a team of two.
 
-### 🚀 Featured Projects
+## Tools I use
 
-| Project | What it does | Stack |
-|---|---|---|
-|
-| 🚗 **[Carvaan](https://github.com/YOUR_USERNAME/carvaan)** | Peer-to-peer car rental app for Pakistan | Flutter, Dart, Firebase |
-| 🌧️ **[Uniflow](https://github.com/YOUR_USERNAME/uniflow)** | Nephron-inspired urban stormwater drainage using CV + agent-based modeling | Python, OpenCV |
-| 🔤 **[Name-Gender Classifier](https://github.com/YOUR_USERNAME/name-gender-classifier)** | Pakistani name-to-gender classifier trained on public taxpayer-list data | Python, Colab |
+Python, JavaScript, SQL, PyTorch, scikit-learn, OpenCV, FastAPI, SQLite, Flutter, Git
 
----
+## Contact
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
-  </picture>
-</p>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/ali-sher-ahmad-408710357/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
-</p>
-
-<!-- Footer wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
-</p>
+[alisherahmad16@gmail.com](mailto:alisherahmad16@gmail.com) | [LinkedIn](https://www.linkedin.com/in/ali-sher-ahmad-408710357)
